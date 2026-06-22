@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Memoro — Terms of Service
+title: Mirando — Terms of Service
 ---
 
 # Terms of Service
@@ -8,7 +8,7 @@ title: Memoro — Terms of Service
 **Last updated:** June 11, 2026
 **Effective date:** June 11, 2026
 
-These Terms of Service ("Terms") govern your use of Memoro (the "App", "Service"). By installing or using the App, you agree to be bound by these Terms. If you do not agree, do not use the App.
+These Terms of Service ("Terms") govern your use of Mirando (the "App", "Service"). By installing or using the App, you agree to be bound by these Terms. If you do not agree, do not use the App.
 
 ---
 
@@ -124,5 +124,5 @@ These Terms are governed by the laws of the Republic of Uzbekistan, without rega
 
 ---
 
-**App identifier:** Memoro
+**App identifier:** Mirando
 **Platforms:** iOS, Android

@@ -1,11 +1,11 @@
 ---
 layout: default
-title: Memoro — Legal
+title: Mirando — Legal
 ---
 
-# Memoro — Legal Documents
+# Mirando — Legal Documents
 
-Memoro is a smart photo gallery for iOS and Android with AI-assisted screenshot organization, memory capsules, a private safe vault, and swipe-based cleanup.
+Mirando is a smart photo gallery for iOS and Android with AI-assisted screenshot organization, memory capsules, a private safe vault, and swipe-based cleanup.
 
 - [Privacy Policy](./privacy-policy.html)
 - [Terms of Service](./terms-of-service.html)

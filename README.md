@@ -1,6 +1,6 @@
 # memoro-legal
 
-Public legal documents for the [Memoro](https://memoro.app) mobile app, hosted via GitHub Pages.
+Public legal documents for the [Mirando](https://memoro.app) mobile app, hosted via GitHub Pages.
 
 - **Privacy Policy:** https://jamshidmirzo.github.io/memoro-legal/privacy-policy
 - **Terms of Service:** https://jamshidmirzo.github.io/memoro-legal/terms-of-service

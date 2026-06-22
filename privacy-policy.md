@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Memoro — Privacy Policy
+title: Mirando — Privacy Policy
 ---
 
 # Privacy Policy
@@ -8,15 +8,15 @@ title: Memoro — Privacy Policy
 **Last updated:** June 11, 2026
 **Effective date:** June 11, 2026
 
-This Privacy Policy describes how Memoro ("we", "our", "the App") collects, uses, and protects your information when you use our mobile application on iOS and Android.
+This Privacy Policy describes how Mirando ("we", "our", "the App") collects, uses, and protects your information when you use our mobile application on iOS and Android.
 
-By using Memoro, you agree to the practices described below. If you do not agree, please do not use the App.
+By using Mirando, you agree to the practices described below. If you do not agree, please do not use the App.
 
 ---
 
 ## 1. Who we are
 
-Memoro is operated by an individual developer based in the Republic of Uzbekistan. You can reach us at **abdufattaxovjamshidmirzo@gmail.com**.
+Mirando is operated by an individual developer based in the Republic of Uzbekistan. You can reach us at **abdufattaxovjamshidmirzo@gmail.com**.
 
 ## 2. Information we collect
 
@@ -93,7 +93,7 @@ You can also delete your account directly inside the App: **Settings → Account
 
 ## 8. Children's privacy
 
-Memoro is not directed to children under 13 (or under the equivalent minimum age in your jurisdiction — 14, 15, or 16 in some countries). We do not knowingly collect personal data from children. If you believe a child has provided us data, contact us and we will delete it.
+Mirando is not directed to children under 13 (or under the equivalent minimum age in your jurisdiction — 14, 15, or 16 in some countries). We do not knowingly collect personal data from children. If you believe a child has provided us data, contact us and we will delete it.
 
 ## 9. Security
 
@@ -121,5 +121,5 @@ For any questions about this Privacy Policy or your data:
 
 ---
 
-**App identifier:** Memoro
+**App identifier:** Mirando
 **Platforms:** iOS, Android
